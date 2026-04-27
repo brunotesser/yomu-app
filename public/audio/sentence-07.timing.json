@@ -1,0 +1,72 @@
+[
+  {
+    "surface": "明日",
+    "start": 0.0,
+    "end": 0.32
+  },
+  {
+    "surface": "から",
+    "start": 0.32,
+    "end": 1.2
+  },
+  {
+    "surface": "全部",
+    "start": 1.28,
+    "end": 1.6
+  },
+  {
+    "surface": "が",
+    "start": 1.6,
+    "end": 1.84
+  },
+  {
+    "surface": "変わる",
+    "start": 1.84,
+    "end": 2.16
+  },
+  {
+    "surface": "それ",
+    "start": 2.613,
+    "end": 3.519
+  },
+  {
+    "surface": "が",
+    "start": 3.519,
+    "end": 3.679
+  },
+  {
+    "surface": "怖く",
+    "start": 3.679,
+    "end": 3.999
+  },
+  {
+    "surface": "て",
+    "start": 3.999,
+    "end": 4.959
+  },
+  {
+    "surface": "少し",
+    "start": 5.039,
+    "end": 5.599
+  },
+  {
+    "surface": "だけ",
+    "start": 5.599,
+    "end": 5.779
+  },
+  {
+    "surface": "楽しみ",
+    "start": 5.779,
+    "end": 6.359
+  },
+  {
+    "surface": "だっ",
+    "start": 6.359,
+    "end": 6.493
+  },
+  {
+    "surface": "た",
+    "start": 6.493,
+    "end": 6.56
+  }
+]

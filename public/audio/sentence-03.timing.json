@@ -1,0 +1,57 @@
+[
+  {
+    "surface": "でも",
+    "start": 0.0,
+    "end": 0.88
+  },
+  {
+    "surface": "今日",
+    "start": 0.92,
+    "end": 1.04
+  },
+  {
+    "surface": "だけ",
+    "start": 1.04,
+    "end": 1.28
+  },
+  {
+    "surface": "は",
+    "start": 1.28,
+    "end": 1.44
+  },
+  {
+    "surface": "何か",
+    "start": 1.44,
+    "end": 2.56
+  },
+  {
+    "surface": "が",
+    "start": 2.56,
+    "end": 2.72
+  },
+  {
+    "surface": "違う",
+    "start": 2.72,
+    "end": 3.2
+  },
+  {
+    "surface": "気",
+    "start": 3.2,
+    "end": 3.28
+  },
+  {
+    "surface": "が",
+    "start": 3.28,
+    "end": 3.36
+  },
+  {
+    "surface": "し",
+    "start": 3.36,
+    "end": 3.52
+  },
+  {
+    "surface": "た",
+    "start": 3.52,
+    "end": 3.6
+  }
+]

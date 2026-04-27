@@ -1,0 +1,52 @@
+[
+  {
+    "surface": "クラスメート",
+    "start": 0.0,
+    "end": 1.2
+  },
+  {
+    "surface": "の",
+    "start": 1.2,
+    "end": 1.68
+  },
+  {
+    "surface": "ひとり",
+    "start": 1.68,
+    "end": 2.08
+  },
+  {
+    "surface": "が",
+    "start": 2.08,
+    "end": 2.16
+  },
+  {
+    "surface": "シャツ",
+    "start": 2.16,
+    "end": 2.4
+  },
+  {
+    "surface": "を",
+    "start": 2.4,
+    "end": 2.48
+  },
+  {
+    "surface": "脱い",
+    "start": 2.48,
+    "end": 2.72
+  },
+  {
+    "surface": "で",
+    "start": 2.72,
+    "end": 2.88
+  },
+  {
+    "surface": "寄こし",
+    "start": 2.88,
+    "end": 3.28
+  },
+  {
+    "surface": "た",
+    "start": 3.28,
+    "end": 3.4
+  }
+]

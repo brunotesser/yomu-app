@@ -1,0 +1,62 @@
+[
+  {
+    "surface": "放課後",
+    "start": 0.0,
+    "end": 0.64
+  },
+  {
+    "surface": "私",
+    "start": 1.92,
+    "end": 2.4
+  },
+  {
+    "surface": "は",
+    "start": 2.4,
+    "end": 3.12
+  },
+  {
+    "surface": "一人",
+    "start": 3.12,
+    "end": 3.44
+  },
+  {
+    "surface": "で",
+    "start": 3.44,
+    "end": 3.8
+  },
+  {
+    "surface": "昇降口",
+    "start": 3.8,
+    "end": 5.2
+  },
+  {
+    "surface": "に",
+    "start": 5.2,
+    "end": 5.36
+  },
+  {
+    "surface": "立ち",
+    "start": 5.36,
+    "end": 5.88
+  },
+  {
+    "surface": "靴",
+    "start": 5.88,
+    "end": 6.32
+  },
+  {
+    "surface": "を",
+    "start": 6.32,
+    "end": 6.4
+  },
+  {
+    "surface": "履き替え",
+    "start": 6.4,
+    "end": 7.04
+  },
+  {
+    "surface": "た",
+    "start": 7.04,
+    "end": 7.12
+  }
+]

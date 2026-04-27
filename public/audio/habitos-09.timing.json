@@ -1,0 +1,42 @@
+[
+  {
+    "surface": "見おろす",
+    "start": 0.0,
+    "end": 0.56
+  },
+  {
+    "surface": "と",
+    "start": 0.56,
+    "end": 0.64
+  },
+  {
+    "surface": "服",
+    "start": 1.36,
+    "end": 1.68
+  },
+  {
+    "surface": "に",
+    "start": 1.68,
+    "end": 1.76
+  },
+  {
+    "surface": "赤い",
+    "start": 1.76,
+    "end": 2.24
+  },
+  {
+    "surface": "染み",
+    "start": 2.24,
+    "end": 2.64
+  },
+  {
+    "surface": "が",
+    "start": 2.64,
+    "end": 2.693
+  },
+  {
+    "surface": "ある",
+    "start": 2.693,
+    "end": 2.799
+  }
+]

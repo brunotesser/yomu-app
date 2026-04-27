@@ -1,0 +1,87 @@
+[
+  {
+    "surface": "わたし",
+    "start": 0.0,
+    "end": 0.321
+  },
+  {
+    "surface": "は",
+    "start": 0.321,
+    "end": 1.121
+  },
+  {
+    "surface": "それ",
+    "start": 1.121,
+    "end": 1.361
+  },
+  {
+    "surface": "で",
+    "start": 1.361,
+    "end": 1.441
+  },
+  {
+    "surface": "折れ",
+    "start": 1.441,
+    "end": 1.721
+  },
+  {
+    "surface": "た",
+    "start": 1.721,
+    "end": 1.841
+  },
+  {
+    "surface": "鼻",
+    "start": 1.841,
+    "end": 2.001
+  },
+  {
+    "surface": "から",
+    "start": 2.001,
+    "end": 2.961
+  },
+  {
+    "surface": "流れ",
+    "start": 2.961,
+    "end": 3.281
+  },
+  {
+    "surface": "でる",
+    "start": 3.281,
+    "end": 3.521
+  },
+  {
+    "surface": "血",
+    "start": 3.521,
+    "end": 3.681
+  },
+  {
+    "surface": "を",
+    "start": 3.681,
+    "end": 3.761
+  },
+  {
+    "surface": "止めよ",
+    "start": 3.761,
+    "end": 4.121
+  },
+  {
+    "surface": "う",
+    "start": 4.121,
+    "end": 4.241
+  },
+  {
+    "surface": "と",
+    "start": 4.241,
+    "end": 4.348
+  },
+  {
+    "surface": "し",
+    "start": 4.348,
+    "end": 4.455
+  },
+  {
+    "surface": "た",
+    "start": 4.455,
+    "end": 4.562
+  }
+]

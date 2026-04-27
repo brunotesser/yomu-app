@@ -1,0 +1,62 @@
+[
+  {
+    "surface": "隣",
+    "start": 0.0,
+    "end": 0.4
+  },
+  {
+    "surface": "の",
+    "start": 0.4,
+    "end": 0.56
+  },
+  {
+    "surface": "席",
+    "start": 0.56,
+    "end": 0.88
+  },
+  {
+    "surface": "の",
+    "start": 0.88,
+    "end": 1.04
+  },
+  {
+    "surface": "田中",
+    "start": 1.04,
+    "end": 1.36
+  },
+  {
+    "surface": "は",
+    "start": 1.36,
+    "end": 2.32
+  },
+  {
+    "surface": "黙っ",
+    "start": 2.4,
+    "end": 2.8
+  },
+  {
+    "surface": "て",
+    "start": 2.8,
+    "end": 2.96
+  },
+  {
+    "surface": "ノート",
+    "start": 2.96,
+    "end": 3.44
+  },
+  {
+    "surface": "を",
+    "start": 3.44,
+    "end": 3.52
+  },
+  {
+    "surface": "閉じ",
+    "start": 3.52,
+    "end": 3.76
+  },
+  {
+    "surface": "た",
+    "start": 3.76,
+    "end": 3.84
+  }
+]

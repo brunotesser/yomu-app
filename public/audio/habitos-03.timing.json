@@ -1,0 +1,52 @@
+[
+  {
+    "surface": "ぶつかっ",
+    "start": 0.0,
+    "end": 0.506
+  },
+  {
+    "surface": "た",
+    "start": 0.506,
+    "end": 0.639
+  },
+  {
+    "surface": "瞬間",
+    "start": 0.639,
+    "end": 0.959
+  },
+  {
+    "surface": "の",
+    "start": 0.959,
+    "end": 1.039
+  },
+  {
+    "surface": "こと",
+    "start": 1.039,
+    "end": 1.439
+  },
+  {
+    "surface": "は",
+    "start": 1.439,
+    "end": 1.679
+  },
+  {
+    "surface": "覚え",
+    "start": 1.679,
+    "end": 2.159
+  },
+  {
+    "surface": "て",
+    "start": 2.159,
+    "end": 2.319
+  },
+  {
+    "surface": "い",
+    "start": 2.319,
+    "end": 2.419
+  },
+  {
+    "surface": "ない",
+    "start": 2.419,
+    "end": 2.619
+  }
+]

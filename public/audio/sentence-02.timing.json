@@ -1,0 +1,62 @@
+[
+  {
+    "surface": "教室",
+    "start": 0.0,
+    "end": 0.56
+  },
+  {
+    "surface": "の",
+    "start": 0.56,
+    "end": 0.613
+  },
+  {
+    "surface": "窓",
+    "start": 0.613,
+    "end": 0.719
+  },
+  {
+    "surface": "から",
+    "start": 0.719,
+    "end": 0.919
+  },
+  {
+    "surface": "見える",
+    "start": 0.919,
+    "end": 1.279
+  },
+  {
+    "surface": "景色",
+    "start": 1.279,
+    "end": 1.839
+  },
+  {
+    "surface": "は",
+    "start": 1.839,
+    "end": 2.319
+  },
+  {
+    "surface": "いつも",
+    "start": 2.319,
+    "end": 2.999
+  },
+  {
+    "surface": "と",
+    "start": 2.999,
+    "end": 3.119
+  },
+  {
+    "surface": "変わら",
+    "start": 3.119,
+    "end": 3.599
+  },
+  {
+    "surface": "なかっ",
+    "start": 3.599,
+    "end": 3.939
+  },
+  {
+    "surface": "た",
+    "start": 3.939,
+    "end": 4.039
+  }
+]

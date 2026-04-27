@@ -1,0 +1,52 @@
+[
+  {
+    "surface": "また",
+    "start": 0.08,
+    "end": 0.32
+  },
+  {
+    "surface": "来年",
+    "start": 0.32,
+    "end": 0.72
+  },
+  {
+    "surface": "も",
+    "start": 0.72,
+    "end": 0.88
+  },
+  {
+    "surface": "頑張ろう",
+    "start": 0.88,
+    "end": 1.36
+  },
+  {
+    "surface": "と",
+    "start": 2.24,
+    "end": 3.12
+  },
+  {
+    "surface": "は",
+    "start": 3.12,
+    "end": 3.12
+  },
+  {
+    "surface": "誰も",
+    "start": 3.2,
+    "end": 3.52
+  },
+  {
+    "surface": "言わ",
+    "start": 3.52,
+    "end": 3.76
+  },
+  {
+    "surface": "なかっ",
+    "start": 3.76,
+    "end": 4.06
+  },
+  {
+    "surface": "た",
+    "start": 4.06,
+    "end": 4.16
+  }
+]

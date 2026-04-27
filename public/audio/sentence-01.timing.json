@@ -1,0 +1,82 @@
+[
+  {
+    "surface": "高校",
+    "start": 0.0,
+    "end": 0.48
+  },
+  {
+    "surface": "二年生",
+    "start": 0.48,
+    "end": 1.32
+  },
+  {
+    "surface": "の",
+    "start": 1.32,
+    "end": 1.68
+  },
+  {
+    "surface": "最後",
+    "start": 1.68,
+    "end": 2.0
+  },
+  {
+    "surface": "の",
+    "start": 2.0,
+    "end": 2.16
+  },
+  {
+    "surface": "日",
+    "start": 2.16,
+    "end": 2.32
+  },
+  {
+    "surface": "桜",
+    "start": 3.36,
+    "end": 3.76
+  },
+  {
+    "surface": "の",
+    "start": 3.76,
+    "end": 3.88
+  },
+  {
+    "surface": "花びら",
+    "start": 3.88,
+    "end": 4.4
+  },
+  {
+    "surface": "が",
+    "start": 4.4,
+    "end": 5.2
+  },
+  {
+    "surface": "風",
+    "start": 5.2,
+    "end": 5.52
+  },
+  {
+    "surface": "に",
+    "start": 5.52,
+    "end": 5.6
+  },
+  {
+    "surface": "舞っ",
+    "start": 5.6,
+    "end": 5.8
+  },
+  {
+    "surface": "て",
+    "start": 5.8,
+    "end": 5.92
+  },
+  {
+    "surface": "い",
+    "start": 5.92,
+    "end": 6.04
+  },
+  {
+    "surface": "た",
+    "start": 6.04,
+    "end": 6.16
+  }
+]

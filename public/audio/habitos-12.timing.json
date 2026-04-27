@@ -1,0 +1,82 @@
+[
+  {
+    "surface": "ショック",
+    "start": 0.0,
+    "end": 0.32
+  },
+  {
+    "surface": "と",
+    "start": 0.32,
+    "end": 0.48
+  },
+  {
+    "surface": "戸惑い",
+    "start": 0.48,
+    "end": 0.8
+  },
+  {
+    "surface": "で",
+    "start": 0.8,
+    "end": 1.24
+  },
+  {
+    "surface": "自分",
+    "start": 1.24,
+    "end": 1.84
+  },
+  {
+    "surface": "の",
+    "start": 1.84,
+    "end": 1.92
+  },
+  {
+    "surface": "けが",
+    "start": 1.92,
+    "end": 2.24
+  },
+  {
+    "surface": "が",
+    "start": 2.24,
+    "end": 2.56
+  },
+  {
+    "surface": "どれほど",
+    "start": 2.56,
+    "end": 3.52
+  },
+  {
+    "surface": "深刻",
+    "start": 3.52,
+    "end": 4.0
+  },
+  {
+    "surface": "か",
+    "start": 4.0,
+    "end": 4.16
+  },
+  {
+    "surface": "わかっ",
+    "start": 4.16,
+    "end": 4.96
+  },
+  {
+    "surface": "て",
+    "start": 4.96,
+    "end": 5.12
+  },
+  {
+    "surface": "い",
+    "start": 5.12,
+    "end": 5.2
+  },
+  {
+    "surface": "なかっ",
+    "start": 5.2,
+    "end": 5.48
+  },
+  {
+    "surface": "た",
+    "start": 5.48,
+    "end": 5.6
+  }
+]

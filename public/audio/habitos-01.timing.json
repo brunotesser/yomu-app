@@ -1,0 +1,92 @@
+[
+  {
+    "surface": "高校",
+    "start": 0.0,
+    "end": 0.48
+  },
+  {
+    "surface": "二",
+    "start": 0.48,
+    "end": 0.64
+  },
+  {
+    "surface": "年生",
+    "start": 0.64,
+    "end": 1.28
+  },
+  {
+    "surface": "の",
+    "start": 1.28,
+    "end": 1.44
+  },
+  {
+    "surface": "最後",
+    "start": 1.44,
+    "end": 1.76
+  },
+  {
+    "surface": "の",
+    "start": 1.76,
+    "end": 2.0
+  },
+  {
+    "surface": "日",
+    "start": 2.0,
+    "end": 2.16
+  },
+  {
+    "surface": "わたし",
+    "start": 3.36,
+    "end": 3.84
+  },
+  {
+    "surface": "は",
+    "start": 3.84,
+    "end": 4.72
+  },
+  {
+    "surface": "顔",
+    "start": 4.72,
+    "end": 5.04
+  },
+  {
+    "surface": "に",
+    "start": 5.04,
+    "end": 5.2
+  },
+  {
+    "surface": "野球",
+    "start": 5.2,
+    "end": 5.68
+  },
+  {
+    "surface": "バット",
+    "start": 5.68,
+    "end": 6.0
+  },
+  {
+    "surface": "の",
+    "start": 6.0,
+    "end": 6.16
+  },
+  {
+    "surface": "直撃",
+    "start": 6.16,
+    "end": 7.28
+  },
+  {
+    "surface": "を",
+    "start": 7.28,
+    "end": 7.44
+  },
+  {
+    "surface": "受け",
+    "start": 7.44,
+    "end": 7.68
+  },
+  {
+    "surface": "た",
+    "start": 7.68,
+    "end": 7.76
+  }
+]

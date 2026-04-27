@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600;700&family=Klee+One:wght@400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { -webkit-tap-highlight-color: transparent; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overscroll-behavior-y: contain;
+}
+
+/* ═══════════════════════════════════════════
+   WASHI DESIGN SYSTEM — CSS Variables
+═══════════════════════════════════════════ */
+:root {
+  --paper-bg:    #f6efdc;
+  --paper-panel: #fcf6e6;
+  --paper-raised:#f9f2e0;
+  --paper-deep:  #ebe2c7;
+  --paper-edge:  #ddd2b3;
+
+  --ink:         #463e30;
+  --ink-soft:    #7a6c54;
+  --ink-faint:   #a3947a;
+  --ink-ghost:   #c2b596;
+
+  --moss:        #7a8866;
+  --ochre:       #b8895e;
+  --brick:       #a8553f;
+  --indigo:      #4a5d6b;
+  --plum:        #8c5e6c;
+
+  --line:        rgba(70,62,48,.10);
+  --line-soft:   rgba(70,62,48,.05);
+
+  --serif-jp: 'Noto Serif JP', 'Yu Mincho', 'Hiragino Mincho ProN', serif;
+}
+
+.dark {
+  --paper-bg:    #1f1d1a;
+  --paper-panel: #2a2724;
+  --paper-raised:#34302b;
+  --paper-deep:  #1a1815;
+  --paper-edge:  #45403a;
+
+  --ink:         #e8dfc8;
+  --ink-soft:    #b8ad94;
+  --ink-faint:   #8a7f68;
+  --ink-ghost:   #5e5546;
+
+  --moss:        #a3b58c;
+  --ochre:       #d4a574;
+  --brick:       #c97560;
+  --indigo:      #7a93a5;
+
+  --line:        rgba(232,223,200,.12);
+  --line-soft:   rgba(232,223,200,.06);
+}
+
+/* ─── Animations ─── */
+@keyframes slideUp {
+  from { transform: translateY(8px); opacity: 0; }
+  to   { transform: translateY(0);   opacity: 1; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes rise {
+  from { transform: translateY(8px); opacity: 0; }
+  to   { transform: translateY(0);   opacity: 1; }
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+
+.animate-slide-up   { animation: slideUp 0.2s ease-out; }
+.animate-pulse-slow { animation: pulse 2s ease-in-out infinite; }
+
+/* ─── Tategaki reading panel ─── */
+.tategaki-panel {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  height: calc(100vh - 130px);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--paper-edge) transparent;
+}
+
+.tategaki-panel ruby      { cursor: pointer; }
+.tategaki-panel ruby rt   { font-size: 0.42em; letter-spacing: 0; font-weight: 400; }
+
+.tategaki-panel::-webkit-scrollbar        { height: 6px; }
+.tategaki-panel::-webkit-scrollbar-thumb  { background: var(--paper-edge); border-radius: 3px; }
+
+/* legacy helper — kept for any old usage */
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* ─── Book cover delete btn hover ─── */
+.book-card-wrap:hover .book-delete-btn { opacity: 1 !important; }

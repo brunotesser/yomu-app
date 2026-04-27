@@ -1,0 +1,97 @@
+[
+  {
+    "surface": "衝突",
+    "start": 0.0,
+    "end": 0.481
+  },
+  {
+    "surface": "の",
+    "start": 0.481,
+    "end": 0.641
+  },
+  {
+    "surface": "力",
+    "start": 0.641,
+    "end": 1.081
+  },
+  {
+    "surface": "が",
+    "start": 1.081,
+    "end": 1.281
+  },
+  {
+    "surface": "激しかっ",
+    "start": 1.281,
+    "end": 1.681
+  },
+  {
+    "surface": "た",
+    "start": 1.681,
+    "end": 1.761
+  },
+  {
+    "surface": "ので",
+    "start": 1.761,
+    "end": 2.041
+  },
+  {
+    "surface": "わたし",
+    "start": 2.041,
+    "end": 3.121
+  },
+  {
+    "surface": "の",
+    "start": 3.121,
+    "end": 3.281
+  },
+  {
+    "surface": "鼻",
+    "start": 3.281,
+    "end": 3.561
+  },
+  {
+    "surface": "は",
+    "start": 3.561,
+    "end": 3.681
+  },
+  {
+    "surface": "砕け",
+    "start": 3.681,
+    "end": 4.001
+  },
+  {
+    "surface": "て",
+    "start": 4.001,
+    "end": 4.201
+  },
+  {
+    "surface": "U",
+    "start": 4.201,
+    "end": 4.401
+  },
+  {
+    "surface": "字",
+    "start": 4.401,
+    "end": 5.201
+  },
+  {
+    "surface": "型",
+    "start": 5.201,
+    "end": 5.441
+  },
+  {
+    "surface": "に",
+    "start": 5.441,
+    "end": 5.521
+  },
+  {
+    "surface": "曲がっ",
+    "start": 5.521,
+    "end": 5.921
+  },
+  {
+    "surface": "た",
+    "start": 5.921,
+    "end": 6.001
+  }
+]

@@ -1,0 +1,117 @@
+[
+  {
+    "surface": "目",
+    "start": 0.0,
+    "end": 0.16
+  },
+  {
+    "surface": "を",
+    "start": 0.16,
+    "end": 0.32
+  },
+  {
+    "surface": "あける",
+    "start": 0.32,
+    "end": 1.0
+  },
+  {
+    "surface": "と",
+    "start": 1.0,
+    "end": 1.44
+  },
+  {
+    "surface": "みんな",
+    "start": 1.52,
+    "end": 1.84
+  },
+  {
+    "surface": "が",
+    "start": 1.84,
+    "end": 2.0
+  },
+  {
+    "surface": "わたし",
+    "start": 2.0,
+    "end": 2.399
+  },
+  {
+    "surface": "を",
+    "start": 2.399,
+    "end": 2.479
+  },
+  {
+    "surface": "見つめ",
+    "start": 2.479,
+    "end": 2.799
+  },
+  {
+    "surface": "たり",
+    "start": 2.799,
+    "end": 3.599
+  },
+  {
+    "surface": "助け",
+    "start": 3.679,
+    "end": 3.999
+  },
+  {
+    "surface": "を",
+    "start": 3.999,
+    "end": 4.159
+  },
+  {
+    "surface": "呼び",
+    "start": 4.159,
+    "end": 4.399
+  },
+  {
+    "surface": "に",
+    "start": 4.399,
+    "end": 4.479
+  },
+  {
+    "surface": "いっ",
+    "start": 4.479,
+    "end": 4.639
+  },
+  {
+    "surface": "たり",
+    "start": 4.639,
+    "end": 4.879
+  },
+  {
+    "surface": "し",
+    "start": 4.879,
+    "end": 4.979
+  },
+  {
+    "surface": "て",
+    "start": 4.979,
+    "end": 5.079
+  },
+  {
+    "surface": "いる",
+    "start": 5.079,
+    "end": 5.279
+  },
+  {
+    "surface": "の",
+    "start": 5.279,
+    "end": 5.399
+  },
+  {
+    "surface": "が",
+    "start": 5.399,
+    "end": 5.519
+  },
+  {
+    "surface": "見え",
+    "start": 5.519,
+    "end": 5.719
+  },
+  {
+    "surface": "た",
+    "start": 5.719,
+    "end": 5.839
+  }
+]

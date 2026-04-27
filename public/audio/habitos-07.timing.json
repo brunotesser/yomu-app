@@ -1,0 +1,102 @@
+[
+  {
+    "surface": "一瞬",
+    "start": 0.0,
+    "end": 0.32
+  },
+  {
+    "surface": "の",
+    "start": 0.32,
+    "end": 0.48
+  },
+  {
+    "surface": "うち",
+    "start": 0.48,
+    "end": 0.68
+  },
+  {
+    "surface": "に",
+    "start": 0.68,
+    "end": 0.8
+  },
+  {
+    "surface": "鼻",
+    "start": 0.8,
+    "end": 1.6
+  },
+  {
+    "surface": "が",
+    "start": 1.6,
+    "end": 1.8
+  },
+  {
+    "surface": "折れ",
+    "start": 1.8,
+    "end": 2.08
+  },
+  {
+    "surface": "頭蓋",
+    "start": 2.08,
+    "end": 3.04
+  },
+  {
+    "surface": "を",
+    "start": 3.04,
+    "end": 3.16
+  },
+  {
+    "surface": "複雑",
+    "start": 3.16,
+    "end": 3.68
+  },
+  {
+    "surface": "骨折",
+    "start": 3.68,
+    "end": 4.08
+  },
+  {
+    "surface": "し",
+    "start": 4.08,
+    "end": 4.24
+  },
+  {
+    "surface": "両方",
+    "start": 4.24,
+    "end": 5.4
+  },
+  {
+    "surface": "の",
+    "start": 5.4,
+    "end": 5.46
+  },
+  {
+    "surface": "眼窩",
+    "start": 5.46,
+    "end": 5.68
+  },
+  {
+    "surface": "が",
+    "start": 5.68,
+    "end": 5.84
+  },
+  {
+    "surface": "砕け",
+    "start": 5.84,
+    "end": 6.24
+  },
+  {
+    "surface": "て",
+    "start": 6.24,
+    "end": 6.4
+  },
+  {
+    "surface": "しまっ",
+    "start": 6.4,
+    "end": 6.8
+  },
+  {
+    "surface": "た",
+    "start": 6.8,
+    "end": 6.96
+  }
+]
